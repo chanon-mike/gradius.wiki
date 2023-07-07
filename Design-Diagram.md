@@ -4,6 +4,7 @@
 erDiagram 
     Game {
         int id PK
+        string status "WAITING | PLAYING | ENDING"
         string[] playerId FK
     }
     Player {
